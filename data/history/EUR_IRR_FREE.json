@@ -49317,11 +49317,11 @@
       "t": "2026-11-28T20:30:00.000Z",
       "t_tehran": "2026-11-29T00:00:00+03:30",
       "open": 327470,
-      "high": 331300,
+      "high": 331620,
       "low": 327470,
-      "close": 331300,
+      "close": 331620,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/08"
@@ -49334,7 +49334,7 @@
     "unit": "toman",
     "count": 3788,
     "next_cursor": null,
-    "published_at": "2026-11-29T09:54:01.541Z",
+    "published_at": "2026-11-29T18:32:38.544Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/EUR_IRR_FREE.json",
     "currency": "IRT"

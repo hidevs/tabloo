@@ -45315,9 +45315,9 @@
       "open": 76690000,
       "high": 77820000,
       "low": 76690000,
-      "close": 77820000,
+      "close": 77100000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/08"
@@ -45330,7 +45330,7 @@
     "unit": "toman",
     "count": 3480,
     "next_cursor": null,
-    "published_at": "2026-11-29T09:54:01.541Z",
+    "published_at": "2026-11-29T18:32:38.544Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_QUARTER_IRR.json",
     "currency": "IRT"
