@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-11-28T20:28:07.085Z",
+    "published_at": "2026-11-29T01:32:16.883Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -14,11 +14,11 @@
       "category": "currency",
       "file": "history/USD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/USD_IRR_FREE.json",
-      "records": 4019,
+      "records": 4020,
       "currency": "IRT",
       "from": "2011-11-25T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "EUR_IRR_FREE",
@@ -27,11 +27,11 @@
       "category": "currency",
       "file": "history/EUR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/EUR_IRR_FREE.json",
-      "records": 3787,
+      "records": 3788,
       "currency": "IRT",
       "from": "2012-06-27T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GBP_IRR_FREE",
@@ -53,11 +53,11 @@
       "category": "currency",
       "file": "history/AED_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AED_IRR_FREE.json",
-      "records": 3717,
+      "records": 3718,
       "currency": "IRT",
       "from": "2012-08-31T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "TRY_IRR_FREE",
@@ -66,11 +66,11 @@
       "category": "currency",
       "file": "history/TRY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/TRY_IRR_FREE.json",
-      "records": 3217,
+      "records": 3218,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "CAD_IRR_FREE",
@@ -79,11 +79,11 @@
       "category": "currency",
       "file": "history/CAD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/CAD_IRR_FREE.json",
-      "records": 3279,
+      "records": 3280,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "CHF_IRR_FREE",
@@ -105,11 +105,11 @@
       "category": "currency",
       "file": "history/CNY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/CNY_IRR_FREE.json",
-      "records": 3242,
+      "records": 3243,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "JPY_IRR_FREE",
@@ -131,11 +131,11 @@
       "category": "currency",
       "file": "history/IQD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/IQD_IRR_FREE.json",
-      "records": 2884,
+      "records": 2885,
       "currency": "IRT",
       "from": "2014-07-22T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "AUD_IRR_FREE",
@@ -144,11 +144,11 @@
       "category": "currency",
       "file": "history/AUD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AUD_IRR_FREE.json",
-      "records": 3276,
+      "records": 3277,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "SGD_IRR_FREE",
@@ -157,11 +157,11 @@
       "category": "currency",
       "file": "history/SGD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SGD_IRR_FREE.json",
-      "records": 3380,
+      "records": 3381,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "NZD_IRR_FREE",
@@ -170,11 +170,11 @@
       "category": "currency",
       "file": "history/NZD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/NZD_IRR_FREE.json",
-      "records": 3373,
+      "records": 3374,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "HKD_IRR_FREE",
@@ -183,11 +183,11 @@
       "category": "currency",
       "file": "history/HKD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/HKD_IRR_FREE.json",
-      "records": 3360,
+      "records": 3361,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "AFN_IRR_FREE",
@@ -196,11 +196,11 @@
       "category": "currency",
       "file": "history/AFN_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AFN_IRR_FREE.json",
-      "records": 3333,
+      "records": 3334,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "PKR_IRR_FREE",
@@ -209,11 +209,11 @@
       "category": "currency",
       "file": "history/PKR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PKR_IRR_FREE.json",
-      "records": 3333,
+      "records": 3334,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "RUB_IRR_FREE",
@@ -222,11 +222,11 @@
       "category": "currency",
       "file": "history/RUB_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/RUB_IRR_FREE.json",
-      "records": 3302,
+      "records": 3303,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "INR_IRR_FREE",
@@ -235,11 +235,11 @@
       "category": "currency",
       "file": "history/INR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/INR_IRR_FREE.json",
-      "records": 3288,
+      "records": 3289,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "SAR_IRR_FREE",
@@ -248,11 +248,11 @@
       "category": "currency",
       "file": "history/SAR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SAR_IRR_FREE.json",
-      "records": 3286,
+      "records": 3287,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "QAR_IRR_FREE",
@@ -261,11 +261,11 @@
       "category": "currency",
       "file": "history/QAR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/QAR_IRR_FREE.json",
-      "records": 3284,
+      "records": 3285,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "BHD_IRR_FREE",
@@ -274,11 +274,11 @@
       "category": "currency",
       "file": "history/BHD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/BHD_IRR_FREE.json",
-      "records": 3282,
+      "records": 3283,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "AZN_IRR_FREE",
@@ -287,11 +287,11 @@
       "category": "currency",
       "file": "history/AZN_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AZN_IRR_FREE.json",
-      "records": 3278,
+      "records": 3279,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "OMR_IRR_FREE",
@@ -300,11 +300,11 @@
       "category": "currency",
       "file": "history/OMR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/OMR_IRR_FREE.json",
-      "records": 3274,
+      "records": 3275,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "KWD_IRR_FREE",
@@ -339,11 +339,11 @@
       "category": "gold",
       "file": "history/GOLD_18K_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_18K_IRR.json",
-      "records": 3571,
+      "records": 3572,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_24K_IRR",
@@ -352,11 +352,11 @@
       "category": "gold",
       "file": "history/GOLD_24K_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_24K_IRR.json",
-      "records": 3430,
+      "records": 3431,
       "currency": "IRT",
       "from": "2014-05-01T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_USED_IRR",
@@ -378,11 +378,11 @@
       "category": "gold",
       "file": "history/GOLD_MESGHAL_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MESGHAL_IRR.json",
-      "records": 3573,
+      "records": 3574,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "XAU_USD",
@@ -391,11 +391,11 @@
       "category": "precious_metal",
       "file": "history/XAU_USD.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/XAU_USD.json",
-      "records": 4181,
+      "records": 4182,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "SILVER",
@@ -404,11 +404,11 @@
       "category": "precious_metal",
       "file": "history/SILVER.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SILVER.json",
-      "records": 4186,
+      "records": 4187,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "SILVER_999_IRR",
@@ -430,11 +430,11 @@
       "category": "precious_metal",
       "file": "history/PLATINUM.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PLATINUM.json",
-      "records": 4685,
+      "records": 4686,
       "currency": "USD",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "PALLADIUM",
@@ -443,11 +443,11 @@
       "category": "precious_metal",
       "file": "history/PALLADIUM.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PALLADIUM.json",
-      "records": 4419,
+      "records": 4420,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_EMAMI_IRR",
@@ -456,11 +456,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_IRR.json",
-      "records": 4180,
+      "records": 4181,
       "currency": "IRT",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_BAHAR_IRR",
@@ -469,11 +469,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_IRR.json",
-      "records": 3552,
+      "records": 3553,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_HALF_IRR",
@@ -482,11 +482,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_IRR.json",
-      "records": 3494,
+      "records": 3495,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_QUARTER_IRR",
@@ -495,11 +495,11 @@
       "category": "coin",
       "file": "history/COIN_QUARTER_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_QUARTER_IRR.json",
-      "records": 3479,
+      "records": 3480,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_GRAMI_IRR",
@@ -508,11 +508,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_GRAMI_IRR.json",
-      "records": 3415,
+      "records": 3416,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_EMAMI_RETAIL_IRR",
@@ -521,11 +521,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_RETAIL_IRR.json",
-      "records": 2429,
+      "records": 2430,
       "currency": "IRT",
       "from": "2017-07-04T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_BAHAR_RETAIL_IRR",
@@ -534,11 +534,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_RETAIL_IRR.json",
-      "records": 2405,
+      "records": 2406,
       "currency": "IRT",
       "from": "2017-07-04T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_HALF_RETAIL_IRR",
@@ -547,11 +547,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_RETAIL_IRR.json",
-      "records": 2359,
+      "records": 2360,
       "currency": "IRT",
       "from": "2017-07-04T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_QUARTER_RETAIL_IRR",
@@ -560,11 +560,11 @@
       "category": "coin",
       "file": "history/COIN_QUARTER_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_QUARTER_RETAIL_IRR.json",
-      "records": 2347,
+      "records": 2348,
       "currency": "IRT",
       "from": "2017-07-04T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_GRAMI_RETAIL_IRR",
@@ -573,11 +573,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_GRAMI_RETAIL_IRR.json",
-      "records": 2313,
+      "records": 2314,
       "currency": "IRT",
       "from": "2017-07-04T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_EMAMI_BUBBLE_IRR",
@@ -586,11 +586,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
-      "records": 2049,
+      "records": 2050,
       "currency": "IRT",
       "from": "2019-01-04T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_BAHAR_BUBBLE_IRR",
@@ -599,11 +599,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_BUBBLE_IRR.json",
-      "records": 2020,
+      "records": 2021,
       "currency": "IRT",
       "from": "2019-02-11T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_HALF_BUBBLE_IRR",
@@ -612,11 +612,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_BUBBLE_IRR.json",
-      "records": 2018,
+      "records": 2019,
       "currency": "IRT",
       "from": "2019-02-11T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_QUARTER_BUBBLE_IRR",
@@ -625,11 +625,11 @@
       "category": "coin",
       "file": "history/COIN_QUARTER_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_QUARTER_BUBBLE_IRR.json",
-      "records": 2019,
+      "records": 2020,
       "currency": "IRT",
       "from": "2019-02-11T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COIN_GRAMI_BUBBLE_IRR",
@@ -638,11 +638,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_GRAMI_BUBBLE_IRR.json",
-      "records": 2020,
+      "records": 2021,
       "currency": "IRT",
       "from": "2019-02-11T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_MELTED_WHOLESALE",
@@ -651,11 +651,11 @@
       "category": "gold",
       "file": "history/GOLD_MELTED_WHOLESALE.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_WHOLESALE.json",
-      "records": 2536,
+      "records": 2537,
       "currency": "IRT",
       "from": "2017-04-06T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_17",
@@ -664,11 +664,11 @@
       "category": "gold",
       "file": "history/GOLD_17.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_17.json",
-      "records": 2532,
+      "records": 2533,
       "currency": "IRT",
       "from": "2017-04-06T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_FUTURES",
@@ -677,11 +677,11 @@
       "category": "gold",
       "file": "history/GOLD_FUTURES.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_FUTURES.json",
-      "records": 2256,
+      "records": 2257,
       "currency": "IRT",
       "from": "2018-03-16T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_WORLD_FUTURES",
@@ -690,11 +690,11 @@
       "category": "gold",
       "file": "history/GOLD_WORLD_FUTURES.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_WORLD_FUTURES.json",
-      "records": 2255,
+      "records": 2256,
       "currency": "IRT",
       "from": "2018-03-16T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_18K_740_IRR",
@@ -703,11 +703,11 @@
       "category": "gold",
       "file": "history/GOLD_18K_740_IRR.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_18K_740_IRR.json",
-      "records": 2251,
+      "records": 2252,
       "currency": "IRT",
       "from": "2018-03-16T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_17_COIN",
@@ -716,11 +716,11 @@
       "category": "gold",
       "file": "history/GOLD_17_COIN.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_17_COIN.json",
-      "records": 2250,
+      "records": 2251,
       "currency": "IRT",
       "from": "2018-03-17T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "GOLD_MELTED_TRANSFER",
@@ -729,11 +729,11 @@
       "category": "gold",
       "file": "history/GOLD_MELTED_TRANSFER.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_TRANSFER.json",
-      "records": 1725,
+      "records": 1726,
       "currency": "IRT",
       "from": "2017-04-06T19:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "USDT_IRR",
@@ -1158,11 +1158,11 @@
       "category": "energy",
       "file": "history/BRENT_USD.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/BRENT_USD.json",
-      "records": 4550,
+      "records": 4551,
       "currency": "USD",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "OIL",
@@ -1184,11 +1184,11 @@
       "category": "energy",
       "file": "history/ENERGY_NATURAL_GAS.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_NATURAL_GAS.json",
-      "records": 4188,
+      "records": 4189,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "OPEC_BASKET_USD",
@@ -1210,11 +1210,11 @@
       "category": "energy",
       "file": "history/ENERGY_GASOLINE_RBOB.json",
       "url": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_GASOLINE_RBOB.json",
-      "records": 4139,
+      "records": 4140,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-11-27T20:30:00.000Z",
-      "history_published_at": "2026-11-28T20:28:07.085Z"
+      "to": "2026-11-28T20:30:00.000Z",
+      "history_published_at": "2026-11-29T01:32:16.883Z"
     },
     {
       "symbol": "COMMODITY_LONDON_COFFEE",

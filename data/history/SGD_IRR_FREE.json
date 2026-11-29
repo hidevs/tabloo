@@ -44001,6 +44001,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/07"
+    },
+    {
+      "t": "2026-11-28T20:30:00.000Z",
+      "t_tehran": "2026-11-29T00:00:00+03:30",
+      "open": 231930,
+      "high": 231930,
+      "low": 231930,
+      "close": 231930,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/08"
     }
   ],
   "meta": {
@@ -44008,9 +44021,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3380,
+    "count": 3381,
     "next_cursor": null,
-    "published_at": "2026-11-28T20:28:07.085Z",
+    "published_at": "2026-11-29T01:32:16.883Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SGD_IRR_FREE.json",
     "currency": "IRT"
