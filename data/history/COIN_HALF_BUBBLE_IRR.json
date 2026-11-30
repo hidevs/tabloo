@@ -26462,6 +26462,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/08"
+    },
+    {
+      "t": "2026-11-29T20:30:00.000Z",
+      "t_tehran": "2026-11-30T00:00:00+03:30",
+      "open": 12337000,
+      "high": 12337000,
+      "low": 12337000,
+      "close": 12337000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/09"
     }
   ],
   "meta": {
@@ -26469,9 +26482,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2019,
+    "count": 2020,
     "next_cursor": null,
-    "published_at": "2026-11-29T18:32:38.544Z",
+    "published_at": "2026-11-30T01:08:18.154Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_BUBBLE_IRR.json",
     "currency": "IRT"
