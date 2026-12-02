@@ -44515,6 +44515,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/10"
+    },
+    {
+      "t": "2026-12-01T20:30:00.000Z",
+      "t_tehran": "2026-12-02T00:00:00+03:30",
+      "open": 38970000,
+      "high": 38970000,
+      "low": 38970000,
+      "close": 38970000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/11"
     }
   ],
   "meta": {
@@ -44522,9 +44535,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3418,
+    "count": 3419,
     "next_cursor": null,
-    "published_at": "2026-12-01T14:32:24.453Z",
+    "published_at": "2026-12-02T12:53:52.043Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_GRAMI_IRR.json",
     "currency": "IRT"

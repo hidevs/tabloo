@@ -45347,6 +45347,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/10"
+    },
+    {
+      "t": "2026-12-01T20:30:00.000Z",
+      "t_tehran": "2026-12-02T00:00:00+03:30",
+      "open": 75990000,
+      "high": 75990000,
+      "low": 75990000,
+      "close": 75990000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/11"
     }
   ],
   "meta": {
@@ -45354,9 +45367,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3482,
+    "count": 3483,
     "next_cursor": null,
-    "published_at": "2026-12-01T14:32:24.453Z",
+    "published_at": "2026-12-02T12:53:52.043Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_QUARTER_IRR.json",
     "currency": "IRT"

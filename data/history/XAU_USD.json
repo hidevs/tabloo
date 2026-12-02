@@ -54435,6 +54435,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/10"
+    },
+    {
+      "t": "2026-12-01T20:30:00.000Z",
+      "t_tehran": "2026-12-02T00:00:00+03:30",
+      "open": 3641.24,
+      "high": 3641.24,
+      "low": 3641.24,
+      "close": 3641.24,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/11"
     }
   ],
   "meta": {
@@ -54442,9 +54455,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4184,
+    "count": 4185,
     "next_cursor": null,
-    "published_at": "2026-12-01T14:32:24.453Z",
+    "published_at": "2026-12-02T12:53:52.043Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/XAU_USD.json",
     "currency": "USD"
