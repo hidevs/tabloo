@@ -22524,6 +22524,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/11"
+    },
+    {
+      "t": "2026-12-02T20:30:00.000Z",
+      "t_tehran": "2026-12-03T00:00:00+03:30",
+      "open": 116252000,
+      "high": 116252000,
+      "low": 116252000,
+      "close": 116252000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/12"
     }
   ],
   "meta": {
@@ -22531,9 +22544,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 1729,
+    "count": 1730,
     "next_cursor": null,
-    "published_at": "2026-12-02T12:53:52.043Z",
+    "published_at": "2026-12-03T15:38:57.606Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_TRANSFER.json",
     "currency": "IRT"
