@@ -48476,6 +48476,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/13"
+    },
+    {
+      "t": "2026-12-04T20:30:00.000Z",
+      "t_tehran": "2026-12-05T00:00:00+03:30",
+      "open": 82551,
+      "high": 82551,
+      "low": 82551,
+      "close": 82551,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/14"
     }
   ],
   "meta": {
@@ -48483,9 +48496,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3723,
+    "count": 3724,
     "next_cursor": null,
-    "published_at": "2026-12-04T17:44:42.379Z",
+    "published_at": "2026-12-05T00:41:13.334Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AED_IRR_FREE.json",
     "currency": "IRT"
