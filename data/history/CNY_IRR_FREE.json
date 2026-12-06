@@ -42309,7 +42309,7 @@
       "low": 44370,
       "close": 44370,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/15"
@@ -42322,7 +42322,7 @@
     "unit": "toman",
     "count": 3250,
     "next_cursor": null,
-    "published_at": "2026-12-05T23:52:04.814Z",
+    "published_at": "2026-12-06T06:00:31.926Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/CNY_IRR_FREE.json",
     "currency": "IRT"
