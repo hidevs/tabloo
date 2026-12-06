@@ -46350,10 +46350,10 @@
       "t_tehran": "2026-12-06T00:00:00+03:30",
       "open": 257650000,
       "high": 257650000,
-      "low": 257650000,
-      "close": 257650000,
+      "low": 255455000,
+      "close": 255455000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/15"
@@ -46366,7 +46366,7 @@
     "unit": "toman",
     "count": 3560,
     "next_cursor": null,
-    "published_at": "2026-12-06T06:00:31.926Z",
+    "published_at": "2026-12-06T15:32:43.306Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_IRR.json",
     "currency": "IRT"
