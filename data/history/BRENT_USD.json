@@ -59311,11 +59311,11 @@
       "t": "2026-12-06T20:30:00.000Z",
       "t_tehran": "2026-12-07T00:00:00+03:30",
       "open": 91.63,
-      "high": 91.63,
+      "high": 93.0052,
       "low": 91.63,
-      "close": 91.63,
+      "close": 93.0052,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/16"
@@ -59328,7 +59328,7 @@
     "unit": "toman",
     "count": 4559,
     "next_cursor": null,
-    "published_at": "2026-12-06T22:39:42.891Z",
+    "published_at": "2026-12-07T04:01:01.777Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/BRENT_USD.json",
     "currency": "USD"

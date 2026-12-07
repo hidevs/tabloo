@@ -43098,7 +43098,7 @@
       "low": 3579,
       "close": 3579,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/16"
@@ -43111,7 +43111,7 @@
     "unit": "toman",
     "count": 3311,
     "next_cursor": null,
-    "published_at": "2026-12-06T22:39:42.891Z",
+    "published_at": "2026-12-07T04:01:01.777Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/RUB_IRR_FREE.json",
     "currency": "IRT"
