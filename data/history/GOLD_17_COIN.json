@@ -29417,10 +29417,10 @@
       "t_tehran": "2026-12-07T00:00:00+03:30",
       "open": 116144062,
       "high": 116144062,
-      "low": 116144062,
-      "close": 116144062,
+      "low": 115976240,
+      "close": 115976240,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/16"
@@ -29433,7 +29433,7 @@
     "unit": "toman",
     "count": 2259,
     "next_cursor": null,
-    "published_at": "2026-12-07T04:01:01.777Z",
+    "published_at": "2026-12-07T16:01:09.336Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_17_COIN.json",
     "currency": "IRT"

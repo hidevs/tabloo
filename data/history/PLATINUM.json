@@ -61101,9 +61101,9 @@
       "open": 1349.6,
       "high": 1369.6,
       "low": 1349.6,
-      "close": 1369.6,
+      "close": 1352.3,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/16"
@@ -61116,7 +61116,7 @@
     "unit": "toman",
     "count": 4694,
     "next_cursor": null,
-    "published_at": "2026-12-07T04:01:01.777Z",
+    "published_at": "2026-12-07T16:01:09.336Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PLATINUM.json",
     "currency": "USD"
