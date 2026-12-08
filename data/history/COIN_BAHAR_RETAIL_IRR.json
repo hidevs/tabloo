@@ -31445,10 +31445,10 @@
       "t_tehran": "2026-12-08T00:00:00+03:30",
       "open": 258200000,
       "high": 258200000,
-      "low": 258200000,
-      "close": 258200000,
+      "low": 256560000,
+      "close": 256560000,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/17"
@@ -31461,7 +31461,7 @@
     "unit": "toman",
     "count": 2415,
     "next_cursor": null,
-    "published_at": "2026-12-08T04:55:21.052Z",
+    "published_at": "2026-12-08T16:15:43.994Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_RETAIL_IRR.json",
     "currency": "IRT"

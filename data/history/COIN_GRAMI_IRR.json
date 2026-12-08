@@ -44602,7 +44602,7 @@
       "low": 37000000,
       "close": 37000000,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/17"
@@ -44615,7 +44615,7 @@
     "unit": "toman",
     "count": 3425,
     "next_cursor": null,
-    "published_at": "2026-12-08T04:55:21.052Z",
+    "published_at": "2026-12-08T16:15:43.994Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_GRAMI_IRR.json",
     "currency": "IRT"
