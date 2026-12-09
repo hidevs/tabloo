@@ -54583,6 +54583,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/17"
+    },
+    {
+      "t": "2026-12-08T20:30:00.000Z",
+      "t_tehran": "2026-12-09T00:00:00+03:30",
+      "open": 44.66,
+      "high": 44.66,
+      "low": 44.66,
+      "close": 44.66,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/18"
     }
   ],
   "meta": {
@@ -54590,9 +54603,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4196,
+    "count": 4197,
     "next_cursor": null,
-    "published_at": "2026-12-08T16:15:43.994Z",
+    "published_at": "2026-12-09T02:00:58.357Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SILVER.json",
     "currency": "USD"
