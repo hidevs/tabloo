@@ -42894,11 +42894,11 @@
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
       "open": 79580,
-      "high": 79580,
+      "high": 79730,
       "low": 79580,
-      "close": 79580,
+      "close": 79730,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/18"
@@ -42911,7 +42911,7 @@
     "unit": "toman",
     "count": 3295,
     "next_cursor": null,
-    "published_at": "2026-12-09T02:00:58.357Z",
+    "published_at": "2026-12-09T14:40:41.136Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/QAR_IRR_FREE.json",
     "currency": "IRT"
