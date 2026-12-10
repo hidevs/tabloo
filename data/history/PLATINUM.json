@@ -61133,6 +61133,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/18"
+    },
+    {
+      "t": "2026-12-09T20:30:00.000Z",
+      "t_tehran": "2026-12-10T00:00:00+03:30",
+      "open": 1352.9,
+      "high": 1352.9,
+      "low": 1352.9,
+      "close": 1352.9,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/19"
     }
   ],
   "meta": {
@@ -61140,9 +61153,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4696,
+    "count": 4697,
     "next_cursor": null,
-    "published_at": "2026-12-09T14:40:41.136Z",
+    "published_at": "2026-12-10T05:30:22.839Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PLATINUM.json",
     "currency": "USD"
