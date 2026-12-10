@@ -42815,6 +42815,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/19"
+    },
+    {
+      "t": "2026-12-10T20:30:00.000Z",
+      "t_tehran": "2026-12-11T00:00:00+03:30",
+      "open": 193230,
+      "high": 193230,
+      "low": 193230,
+      "close": 193230,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/20"
     }
   ],
   "meta": {
@@ -42822,9 +42835,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3288,
+    "count": 3289,
     "next_cursor": null,
-    "published_at": "2026-12-10T05:30:22.839Z",
+    "published_at": "2026-12-10T21:16:05.909Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AUD_IRR_FREE.json",
     "currency": "IRT"
