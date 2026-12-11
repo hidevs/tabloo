@@ -42790,7 +42790,7 @@
       "low": 762780,
       "close": 762780,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/20"
@@ -42803,7 +42803,7 @@
     "unit": "toman",
     "count": 3287,
     "next_cursor": null,
-    "published_at": "2026-12-10T21:16:05.909Z",
+    "published_at": "2026-12-11T11:02:25.158Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/OMR_IRR_FREE.json",
     "currency": "IRT"
