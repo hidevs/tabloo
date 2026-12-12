@@ -46693,10 +46693,10 @@
       "t_tehran": "2026-12-12T00:00:00+03:30",
       "open": 114098000,
       "high": 114098000,
-      "low": 114098000,
-      "close": 114098000,
+      "low": 110901000,
+      "close": 110901000,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/21"
@@ -46709,7 +46709,7 @@
     "unit": "toman",
     "count": 3587,
     "next_cursor": null,
-    "published_at": "2026-12-12T04:26:23.768Z",
+    "published_at": "2026-12-12T19:58:34.327Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MESGHAL_IRR.json",
     "currency": "IRT"
