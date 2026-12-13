@@ -43923,6 +43923,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/21"
+    },
+    {
+      "t": "2026-12-12T20:30:00.000Z",
+      "t_tehran": "2026-12-13T00:00:00+03:30",
+      "open": 37420,
+      "high": 37420,
+      "low": 37420,
+      "close": 37420,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/22"
     }
   ],
   "meta": {
@@ -43930,9 +43943,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3374,
+    "count": 3375,
     "next_cursor": null,
-    "published_at": "2026-12-12T19:58:34.327Z",
+    "published_at": "2026-12-13T08:27:54.424Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/HKD_IRR_FREE.json",
     "currency": "IRT"
