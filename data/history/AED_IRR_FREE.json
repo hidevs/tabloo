@@ -48599,10 +48599,10 @@
       "t_tehran": "2026-12-14T00:00:00+03:30",
       "open": 79808,
       "high": 79808,
-      "low": 79808,
-      "close": 79808,
+      "low": 78118,
+      "close": 78118,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/23"
@@ -48615,7 +48615,7 @@
     "unit": "toman",
     "count": 3733,
     "next_cursor": null,
-    "published_at": "2026-12-14T00:03:01.535Z",
+    "published_at": "2026-12-14T14:43:11.425Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AED_IRR_FREE.json",
     "currency": "IRT"

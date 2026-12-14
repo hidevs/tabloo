@@ -44125,10 +44125,10 @@
       "t_tehran": "2026-12-14T00:00:00+03:30",
       "open": 157690,
       "high": 157690,
-      "low": 157690,
-      "close": 157690,
+      "low": 153750,
+      "close": 153750,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/23"
@@ -44141,7 +44141,7 @@
     "unit": "toman",
     "count": 3389,
     "next_cursor": null,
-    "published_at": "2026-12-14T00:03:01.535Z",
+    "published_at": "2026-12-14T14:43:11.425Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/NZD_IRR_FREE.json",
     "currency": "IRT"
