@@ -59397,6 +59397,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/22"
+    },
+    {
+      "t": "2026-12-13T20:30:00.000Z",
+      "t_tehran": "2026-12-14T00:00:00+03:30",
+      "open": 84.9209,
+      "high": 84.9209,
+      "low": 84.9209,
+      "close": 84.9209,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/23"
     }
   ],
   "meta": {
@@ -59404,9 +59417,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4565,
+    "count": 4566,
     "next_cursor": null,
-    "published_at": "2026-12-13T08:27:54.424Z",
+    "published_at": "2026-12-14T00:03:01.535Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/BRENT_USD.json",
     "currency": "USD"
