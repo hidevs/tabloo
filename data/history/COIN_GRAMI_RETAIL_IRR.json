@@ -30354,6 +30354,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/23"
+    },
+    {
+      "t": "2026-12-14T20:30:00.000Z",
+      "t_tehran": "2026-12-15T00:00:00+03:30",
+      "open": 36200000,
+      "high": 36200000,
+      "low": 36200000,
+      "close": 36200000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/24"
     }
   ],
   "meta": {
@@ -30361,9 +30374,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2329,
+    "count": 2330,
     "next_cursor": null,
-    "published_at": "2026-12-14T14:43:11.425Z",
+    "published_at": "2026-12-15T11:52:44.902Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_GRAMI_RETAIL_IRR.json",
     "currency": "IRT"
