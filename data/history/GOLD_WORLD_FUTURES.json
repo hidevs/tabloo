@@ -29610,6 +29610,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/25"
+    },
+    {
+      "t": "2026-12-16T20:30:00.000Z",
+      "t_tehran": "2026-12-17T00:00:00+03:30",
+      "open": 108545000,
+      "high": 108545000,
+      "low": 108545000,
+      "close": 108545000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/26"
     }
   ],
   "meta": {
@@ -29617,9 +29630,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2273,
+    "count": 2274,
     "next_cursor": null,
-    "published_at": "2026-12-16T16:45:15.402Z",
+    "published_at": "2026-12-16T23:20:54.849Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_WORLD_FUTURES.json",
     "currency": "IRT"
