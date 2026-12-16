@@ -43629,11 +43629,11 @@
       "t": "2026-12-15T20:30:00.000Z",
       "t_tehran": "2026-12-16T00:00:00+03:30",
       "open": 1022.2,
-      "high": 1022.2,
+      "high": 1033.2,
       "low": 1022.2,
-      "close": 1022.2,
+      "close": 1033.2,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/25"
@@ -43646,7 +43646,7 @@
     "unit": "toman",
     "count": 3351,
     "next_cursor": null,
-    "published_at": "2026-12-16T05:37:31.559Z",
+    "published_at": "2026-12-16T16:45:15.402Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PKR_IRR_FREE.json",
     "currency": "IRT"

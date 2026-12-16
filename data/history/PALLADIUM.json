@@ -58635,10 +58635,10 @@
       "t_tehran": "2026-12-16T00:00:00+03:30",
       "open": 887.5,
       "high": 887.5,
-      "low": 887.5,
-      "close": 887.5,
+      "low": 861,
+      "close": 861,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/25"
@@ -58651,7 +58651,7 @@
     "unit": "toman",
     "count": 4437,
     "next_cursor": null,
-    "published_at": "2026-12-16T05:37:31.559Z",
+    "published_at": "2026-12-16T16:45:15.402Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PALLADIUM.json",
     "currency": "USD"
