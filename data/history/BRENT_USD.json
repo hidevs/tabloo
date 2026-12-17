@@ -59443,9 +59443,9 @@
       "open": 86.4485,
       "high": 87.7288,
       "low": 86.4485,
-      "close": 87.7288,
+      "close": 87.48,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
@@ -59458,7 +59458,7 @@
     "unit": "toman",
     "count": 4569,
     "next_cursor": null,
-    "published_at": "2026-12-17T03:26:33.733Z",
+    "published_at": "2026-12-17T10:20:14.962Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/BRENT_USD.json",
     "currency": "USD"
