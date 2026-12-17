@@ -52591,6 +52591,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
+    },
+    {
+      "t": "2026-12-17T20:30:00.000Z",
+      "t_tehran": "2026-12-18T00:00:00+03:30",
+      "open": 286500,
+      "high": 286500,
+      "low": 286500,
+      "close": 286500,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/27"
     }
   ],
   "meta": {
@@ -52598,9 +52611,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4038,
+    "count": 4039,
     "next_cursor": null,
-    "published_at": "2026-12-17T16:48:34.010Z",
+    "published_at": "2026-12-17T20:58:38.308Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/USD_IRR_FREE.json",
     "currency": "IRT"
