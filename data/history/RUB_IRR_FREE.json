@@ -43224,11 +43224,11 @@
       "t": "2026-12-16T20:30:00.000Z",
       "t_tehran": "2026-12-17T00:00:00+03:30",
       "open": 3470,
-      "high": 3472,
+      "high": 3499,
       "low": 3470,
-      "close": 3472,
+      "close": 3499,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
@@ -43241,7 +43241,7 @@
     "unit": "toman",
     "count": 3321,
     "next_cursor": null,
-    "published_at": "2026-12-17T10:20:14.962Z",
+    "published_at": "2026-12-17T16:48:34.010Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/RUB_IRR_FREE.json",
     "currency": "IRT"

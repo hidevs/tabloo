@@ -29565,9 +29565,9 @@
       "open": 24723600,
       "high": 24812400,
       "low": 24723600,
-      "close": 24812400,
+      "close": 24805600,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
@@ -29580,7 +29580,7 @@
     "unit": "toman",
     "count": 2270,
     "next_cursor": null,
-    "published_at": "2026-12-17T10:20:14.962Z",
+    "published_at": "2026-12-17T16:48:34.010Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_18K_740_IRR.json",
     "currency": "IRT"

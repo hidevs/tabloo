@@ -43026,9 +43026,9 @@
       "open": 77071,
       "high": 77131,
       "low": 77071,
-      "close": 77131,
+      "close": 77103,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
@@ -43041,7 +43041,7 @@
     "unit": "toman",
     "count": 3305,
     "next_cursor": null,
-    "published_at": "2026-12-17T10:20:14.962Z",
+    "published_at": "2026-12-17T16:48:34.010Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SAR_IRR_FREE.json",
     "currency": "IRT"
