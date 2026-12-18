@@ -54707,9 +54707,9 @@
       "open": 43.52,
       "high": 43.52,
       "low": 42.54,
-      "close": 42.54,
+      "close": 42.92,
       "volume": null,
-      "ticks": 4,
+      "ticks": 5,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/27"
@@ -54722,7 +54722,7 @@
     "unit": "toman",
     "count": 4206,
     "next_cursor": null,
-    "published_at": "2026-12-18T12:02:41.953Z",
+    "published_at": "2026-12-18T17:49:24.423Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SILVER.json",
     "currency": "USD"
