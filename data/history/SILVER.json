@@ -54706,10 +54706,10 @@
       "t_tehran": "2026-12-18T00:00:00+03:30",
       "open": 43.52,
       "high": 43.52,
-      "low": 43.26,
-      "close": 43.26,
+      "low": 42.68,
+      "close": 42.68,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/27"
@@ -54722,7 +54722,7 @@
     "unit": "toman",
     "count": 4206,
     "next_cursor": null,
-    "published_at": "2026-12-18T00:22:09.222Z",
+    "published_at": "2026-12-18T05:45:43.047Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SILVER.json",
     "currency": "USD"
