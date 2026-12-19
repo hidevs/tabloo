@@ -46526,6 +46526,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
+    },
+    {
+      "t": "2026-12-19T20:30:00.000Z",
+      "t_tehran": "2026-12-20T00:00:00+03:30",
+      "open": 247410000,
+      "high": 247410000,
+      "low": 247410000,
+      "close": 247410000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/29"
     }
   ],
   "meta": {
@@ -46533,9 +46546,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3573,
+    "count": 3574,
     "next_cursor": null,
-    "published_at": "2026-12-19T20:29:00.557Z",
+    "published_at": "2026-12-19T23:23:13.122Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_IRR.json",
     "currency": "IRT"
