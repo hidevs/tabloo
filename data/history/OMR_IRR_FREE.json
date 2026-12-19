@@ -42890,11 +42890,11 @@
       "t": "2026-12-18T20:30:00.000Z",
       "t_tehran": "2026-12-19T00:00:00+03:30",
       "open": 752390,
-      "high": 752390,
+      "high": 754280,
       "low": 752390,
-      "close": 752390,
+      "close": 754280,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
@@ -42907,7 +42907,7 @@
     "unit": "toman",
     "count": 3295,
     "next_cursor": null,
-    "published_at": "2026-12-19T06:46:00.585Z",
+    "published_at": "2026-12-19T12:57:53.372Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/OMR_IRR_FREE.json",
     "currency": "IRT"
