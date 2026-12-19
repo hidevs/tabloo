@@ -54143,7 +54143,7 @@
       "low": 2.45,
       "close": 2.45,
       "volume": null,
-      "ticks": 5,
+      "ticks": 6,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
@@ -54156,7 +54156,7 @@
     "unit": "toman",
     "count": 4160,
     "next_cursor": null,
-    "published_at": "2026-12-19T17:30:34.284Z",
+    "published_at": "2026-12-19T20:29:00.557Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_GASOLINE_RBOB.json",
     "currency": "USD"
