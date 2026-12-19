@@ -22739,9 +22739,9 @@
       "open": 108902000,
       "high": 109485000,
       "low": 108902000,
-      "close": 109485000,
+      "close": 109171000,
       "volume": null,
-      "ticks": 4,
+      "ticks": 5,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
@@ -22754,7 +22754,7 @@
     "unit": "toman",
     "count": 1746,
     "next_cursor": null,
-    "published_at": "2026-12-19T12:57:53.372Z",
+    "published_at": "2026-12-19T17:30:34.284Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_TRANSFER.json",
     "currency": "IRT"
