@@ -45812,7 +45812,7 @@
       "low": 132980000,
       "close": 132980000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
@@ -45825,7 +45825,7 @@
     "unit": "toman",
     "count": 3515,
     "next_cursor": null,
-    "published_at": "2026-12-19T01:02:20.916Z",
+    "published_at": "2026-12-19T06:46:00.585Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_IRR.json",
     "currency": "IRT"

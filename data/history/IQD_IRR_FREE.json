@@ -38060,7 +38060,7 @@
       "low": 185.4,
       "close": 185.4,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
@@ -38073,7 +38073,7 @@
     "unit": "toman",
     "count": 2905,
     "next_cursor": null,
-    "published_at": "2026-12-19T01:02:20.916Z",
+    "published_at": "2026-12-19T06:46:00.585Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/IQD_IRR_FREE.json",
     "currency": "IRT"
