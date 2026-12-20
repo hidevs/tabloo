@@ -54160,6 +54160,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/29"
+    },
+    {
+      "t": "2026-12-20T20:30:00.000Z",
+      "t_tehran": "2026-12-21T00:00:00+03:30",
+      "open": 2.45,
+      "high": 2.45,
+      "low": 2.45,
+      "close": 2.45,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/30"
     }
   ],
   "meta": {
@@ -54167,9 +54180,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4161,
+    "count": 4162,
     "next_cursor": null,
-    "published_at": "2026-12-20T19:28:52.327Z",
+    "published_at": "2026-12-20T22:43:25.441Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_GASOLINE_RBOB.json",
     "currency": "USD"
