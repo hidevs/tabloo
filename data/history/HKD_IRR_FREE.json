@@ -44019,11 +44019,11 @@
       "t": "2026-12-19T20:30:00.000Z",
       "t_tehran": "2026-12-20T00:00:00+03:30",
       "open": 36940,
-      "high": 37130,
+      "high": 37210,
       "low": 36940,
-      "close": 37130,
+      "close": 37210,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/29"
@@ -44036,7 +44036,7 @@
     "unit": "toman",
     "count": 3382,
     "next_cursor": null,
-    "published_at": "2026-12-20T08:37:09.497Z",
+    "published_at": "2026-12-20T15:04:43.369Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/HKD_IRR_FREE.json",
     "currency": "IRT"
