@@ -22751,10 +22751,10 @@
       "t_tehran": "2026-12-20T00:00:00+03:30",
       "open": 109171000,
       "high": 109171000,
-      "low": 108099000,
-      "close": 108099000,
+      "low": 107597000,
+      "close": 107597000,
       "volume": null,
-      "ticks": 4,
+      "ticks": 5,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/29"
@@ -22767,7 +22767,7 @@
     "unit": "toman",
     "count": 1747,
     "next_cursor": null,
-    "published_at": "2026-12-20T15:04:43.369Z",
+    "published_at": "2026-12-20T19:28:52.327Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_TRANSFER.json",
     "currency": "IRT"

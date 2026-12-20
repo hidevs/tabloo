@@ -54728,10 +54728,10 @@
       "t_tehran": "2026-12-20T00:00:00+03:30",
       "open": 251660000,
       "high": 251660000,
-      "low": 249760000,
-      "close": 249760000,
+      "low": 248920000,
+      "close": 248920000,
       "volume": null,
-      "ticks": 4,
+      "ticks": 5,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/29"
@@ -54744,7 +54744,7 @@
     "unit": "toman",
     "count": 4202,
     "next_cursor": null,
-    "published_at": "2026-12-20T15:04:43.369Z",
+    "published_at": "2026-12-20T19:28:52.327Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_IRR.json",
     "currency": "IRT"
