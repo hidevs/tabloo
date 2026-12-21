@@ -27312,10 +27312,10 @@
       "t_tehran": "2026-12-21T00:00:00+03:30",
       "open": 1065000,
       "high": 1065000,
-      "low": 1065000,
-      "close": 1065000,
+      "low": 101000,
+      "close": 101000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/30"
@@ -27328,7 +27328,7 @@
     "unit": "toman",
     "count": 2072,
     "next_cursor": null,
-    "published_at": "2026-12-21T01:51:41.616Z",
+    "published_at": "2026-12-21T08:27:49.710Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
     "currency": "IRT"
