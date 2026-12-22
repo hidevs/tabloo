@@ -26627,6 +26627,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 5574000,
+      "high": 5574000,
+      "low": 5574000,
+      "close": 5574000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -26634,9 +26647,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2044,
+    "count": 2045,
     "next_cursor": null,
-    "published_at": "2026-12-22T15:14:46.098Z",
+    "published_at": "2026-12-22T20:59:27.114Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_GRAMI_BUBBLE_IRR.json",
     "currency": "IRT"
