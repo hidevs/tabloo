@@ -29681,10 +29681,10 @@
       "t_tehran": "2026-12-22T00:00:00+03:30",
       "open": 109095000,
       "high": 109095000,
-      "low": 109095000,
-      "close": 109095000,
+      "low": 108383000,
+      "close": 108383000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/01"
@@ -29697,7 +29697,7 @@
     "unit": "toman",
     "count": 2279,
     "next_cursor": null,
-    "published_at": "2026-12-22T07:24:30.531Z",
+    "published_at": "2026-12-22T15:14:46.098Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_WORLD_FUTURES.json",
     "currency": "IRT"

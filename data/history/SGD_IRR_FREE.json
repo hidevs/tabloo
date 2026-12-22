@@ -44306,10 +44306,10 @@
       "t_tehran": "2026-12-22T00:00:00+03:30",
       "open": 222710,
       "high": 222710,
-      "low": 222710,
-      "close": 222710,
+      "low": 222640,
+      "close": 222640,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/01"
@@ -44322,7 +44322,7 @@
     "unit": "toman",
     "count": 3404,
     "next_cursor": null,
-    "published_at": "2026-12-22T07:24:30.531Z",
+    "published_at": "2026-12-22T15:14:46.098Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/SGD_IRR_FREE.json",
     "currency": "IRT"
