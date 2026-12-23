@@ -46843,6 +46843,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 108454000,
+      "high": 108454000,
+      "low": 108454000,
+      "close": 108454000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -46850,9 +46863,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3598,
+    "count": 3599,
     "next_cursor": null,
-    "published_at": "2026-12-23T15:33:12.008Z",
+    "published_at": "2026-12-23T21:06:14.792Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MESGHAL_IRR.json",
     "currency": "IRT"

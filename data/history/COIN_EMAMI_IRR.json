@@ -54774,6 +54774,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 252260000,
+      "high": 252260000,
+      "low": 252260000,
+      "close": 252260000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -54781,9 +54794,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4205,
+    "count": 4206,
     "next_cursor": null,
-    "published_at": "2026-12-23T15:33:12.008Z",
+    "published_at": "2026-12-23T21:06:14.792Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_IRR.json",
     "currency": "IRT"
