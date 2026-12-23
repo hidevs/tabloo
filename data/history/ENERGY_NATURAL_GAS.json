@@ -54767,10 +54767,10 @@
       "t_tehran": "2026-12-23T00:00:00+03:30",
       "open": 3.58,
       "high": 3.6,
-      "low": 3.58,
-      "close": 3.6,
+      "low": 3.52,
+      "close": 3.52,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/02"
@@ -54783,7 +54783,7 @@
     "unit": "toman",
     "count": 4213,
     "next_cursor": null,
-    "published_at": "2026-12-23T01:12:45.970Z",
+    "published_at": "2026-12-23T07:40:35.423Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_NATURAL_GAS.json",
     "currency": "USD"

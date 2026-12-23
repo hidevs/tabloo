@@ -26739,7 +26739,7 @@
       "low": 10571000,
       "close": 10571000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/02"
@@ -26752,7 +26752,7 @@
     "unit": "toman",
     "count": 2044,
     "next_cursor": null,
-    "published_at": "2026-12-23T01:12:45.970Z",
+    "published_at": "2026-12-23T07:40:35.423Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_QUARTER_BUBBLE_IRR.json",
     "currency": "IRT"
