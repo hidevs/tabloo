@@ -52674,11 +52674,11 @@
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
       "open": 289500,
-      "high": 289500,
+      "high": 289710,
       "low": 288800,
-      "close": 288800,
+      "close": 289710,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/03"
@@ -52691,7 +52691,7 @@
     "unit": "toman",
     "count": 4045,
     "next_cursor": null,
-    "published_at": "2026-12-24T08:31:55.084Z",
+    "published_at": "2026-12-24T15:52:02.899Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/USD_IRR_FREE.json",
     "currency": "IRT"

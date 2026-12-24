@@ -48730,9 +48730,9 @@
       "open": 79093,
       "high": 79235,
       "low": 79093,
-      "close": 79235,
+      "close": 79234,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/03"
@@ -48745,7 +48745,7 @@
     "unit": "toman",
     "count": 3743,
     "next_cursor": null,
-    "published_at": "2026-12-24T08:31:55.084Z",
+    "published_at": "2026-12-24T15:52:02.899Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AED_IRR_FREE.json",
     "currency": "IRT"

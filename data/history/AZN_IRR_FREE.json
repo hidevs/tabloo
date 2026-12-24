@@ -43015,9 +43015,9 @@
       "open": 170460,
       "high": 170790,
       "low": 170460,
-      "close": 170790,
+      "close": 170780,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/03"
@@ -43030,7 +43030,7 @@
     "unit": "toman",
     "count": 3304,
     "next_cursor": null,
-    "published_at": "2026-12-24T08:31:55.084Z",
+    "published_at": "2026-12-24T15:52:02.899Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AZN_IRR_FREE.json",
     "currency": "IRT"
