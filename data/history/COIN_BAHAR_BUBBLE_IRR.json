@@ -26953,6 +26953,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 2698000,
+      "high": 2698000,
+      "low": 2698000,
+      "close": 2698000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -26960,9 +26973,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2046,
+    "count": 2047,
     "next_cursor": null,
-    "published_at": "2026-12-24T15:52:02.899Z",
+    "published_at": "2026-12-24T21:03:17.627Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_BUBBLE_IRR.json",
     "currency": "IRT"
