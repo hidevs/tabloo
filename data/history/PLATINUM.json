@@ -61333,11 +61333,11 @@
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
       "open": 1377.6,
-      "high": 1377.6,
+      "high": 1378.4,
       "low": 1377.6,
-      "close": 1377.6,
+      "close": 1378.4,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
@@ -61350,7 +61350,7 @@
     "unit": "toman",
     "count": 4712,
     "next_cursor": null,
-    "published_at": "2026-12-25T01:33:35.675Z",
+    "published_at": "2026-12-25T08:38:53.119Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PLATINUM.json",
     "currency": "USD"
