@@ -33380,6 +33380,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 108048000,
+      "high": 108048000,
+      "low": 108048000,
+      "close": 108048000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -33387,9 +33400,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2563,
+    "count": 2564,
     "next_cursor": null,
-    "published_at": "2026-12-25T16:16:44.119Z",
+    "published_at": "2026-12-25T21:27:01.053Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_WHOLESALE.json",
     "currency": "IRT"
