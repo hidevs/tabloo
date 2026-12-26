@@ -42257,10 +42257,10 @@
       "t_tehran": "2026-12-26T00:00:00+03:30",
       "open": 5640,
       "high": 5640,
-      "low": 5640,
-      "close": 5640,
+      "low": 5610,
+      "close": 5610,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/05"
@@ -42273,7 +42273,7 @@
     "unit": "toman",
     "count": 3245,
     "next_cursor": null,
-    "published_at": "2026-12-26T01:30:40.594Z",
+    "published_at": "2026-12-26T07:46:30.042Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/TRY_IRR_FREE.json",
     "currency": "IRT"
