@@ -38148,10 +38148,10 @@
       "t_tehran": "2026-12-26T00:00:00+03:30",
       "open": 186.3,
       "high": 186.3,
-      "low": 185.6,
-      "close": 185.6,
+      "low": 184.3,
+      "close": 184.3,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/05"
@@ -38164,7 +38164,7 @@
     "unit": "toman",
     "count": 2912,
     "next_cursor": null,
-    "published_at": "2026-12-26T07:46:30.042Z",
+    "published_at": "2026-12-26T14:42:39.665Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/IQD_IRR_FREE.json",
     "currency": "IRT"

@@ -42566,10 +42566,10 @@
       "t_tehran": "2026-12-26T00:00:00+03:30",
       "open": 43490,
       "high": 43490,
-      "low": 43310,
-      "close": 43310,
+      "low": 43030,
+      "close": 43030,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/05"
@@ -42582,7 +42582,7 @@
     "unit": "toman",
     "count": 3270,
     "next_cursor": null,
-    "published_at": "2026-12-26T07:46:30.042Z",
+    "published_at": "2026-12-26T14:42:39.665Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/CNY_IRR_FREE.json",
     "currency": "IRT"
