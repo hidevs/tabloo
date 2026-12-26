@@ -46611,9 +46611,9 @@
       "open": 246390000,
       "high": 246390000,
       "low": 243510000,
-      "close": 243510000,
+      "close": 243540000,
       "volume": null,
-      "ticks": 4,
+      "ticks": 5,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/05"
@@ -46626,7 +46626,7 @@
     "unit": "toman",
     "count": 3580,
     "next_cursor": null,
-    "published_at": "2026-12-26T14:42:39.665Z",
+    "published_at": "2026-12-26T19:17:57.411Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_BAHAR_IRR.json",
     "currency": "IRT"

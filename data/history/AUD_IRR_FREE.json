@@ -43016,10 +43016,10 @@
       "t_tehran": "2026-12-26T00:00:00+03:30",
       "open": 189320,
       "high": 189320,
-      "low": 187310,
-      "close": 187310,
+      "low": 187170,
+      "close": 187170,
       "volume": null,
-      "ticks": 4,
+      "ticks": 5,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/05"
@@ -43032,7 +43032,7 @@
     "unit": "toman",
     "count": 3304,
     "next_cursor": null,
-    "published_at": "2026-12-26T14:42:39.665Z",
+    "published_at": "2026-12-26T19:17:57.411Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AUD_IRR_FREE.json",
     "currency": "IRT"
