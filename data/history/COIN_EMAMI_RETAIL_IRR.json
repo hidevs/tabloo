@@ -32019,6 +32019,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/06"
+    },
+    {
+      "t": "2026-12-27T20:30:00.000Z",
+      "t_tehran": "2026-12-28T00:00:00+03:30",
+      "open": 249030000,
+      "high": 249030000,
+      "low": 249030000,
+      "close": 249030000,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/07"
     }
   ],
   "meta": {
@@ -32026,9 +32039,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2458,
+    "count": 2459,
     "next_cursor": null,
-    "published_at": "2026-12-27T16:29:13.370Z",
+    "published_at": "2026-12-27T20:56:11.104Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_RETAIL_IRR.json",
     "currency": "IRT"
