@@ -45913,10 +45913,10 @@
       "t_tehran": "2026-12-27T00:00:00+03:30",
       "open": 129640000,
       "high": 129640000,
-      "low": 129580000,
-      "close": 129580000,
+      "low": 128350000,
+      "close": 128350000,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/06"
@@ -45929,7 +45929,7 @@
     "unit": "toman",
     "count": 3523,
     "next_cursor": null,
-    "published_at": "2026-12-27T09:14:29.696Z",
+    "published_at": "2026-12-27T16:29:13.370Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_IRR.json",
     "currency": "IRT"

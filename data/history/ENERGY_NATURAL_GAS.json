@@ -54822,7 +54822,7 @@
       "low": 3.44,
       "close": 3.44,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/06"
@@ -54835,7 +54835,7 @@
     "unit": "toman",
     "count": 4217,
     "next_cursor": null,
-    "published_at": "2026-12-27T09:14:29.696Z",
+    "published_at": "2026-12-27T16:29:13.370Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_NATURAL_GAS.json",
     "currency": "USD"
