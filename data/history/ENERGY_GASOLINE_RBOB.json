@@ -54257,10 +54257,10 @@
       "t_tehran": "2026-12-28T00:00:00+03:30",
       "open": 2.42,
       "high": 2.42,
-      "low": 2.42,
-      "close": 2.42,
+      "low": 2.41,
+      "close": 2.41,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/07"
@@ -54273,7 +54273,7 @@
     "unit": "toman",
     "count": 4169,
     "next_cursor": null,
-    "published_at": "2026-12-27T20:56:11.104Z",
+    "published_at": "2026-12-28T00:40:51.432Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_GASOLINE_RBOB.json",
     "currency": "USD"
