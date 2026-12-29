@@ -29704,9 +29704,9 @@
       "open": 110000883,
       "high": 112820739,
       "low": 110000883,
-      "close": 112820739,
+      "close": 111944089,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/08"
@@ -29719,7 +29719,7 @@
     "unit": "toman",
     "count": 2281,
     "next_cursor": null,
-    "published_at": "2026-12-29T09:53:15.335Z",
+    "published_at": "2026-12-29T17:44:31.868Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_17_COIN.json",
     "currency": "IRT"

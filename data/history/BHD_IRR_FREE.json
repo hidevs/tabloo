@@ -43128,9 +43128,9 @@
       "open": 771740,
       "high": 777420,
       "low": 771740,
-      "close": 777420,
+      "close": 777010,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/08"
@@ -43143,7 +43143,7 @@
     "unit": "toman",
     "count": 3313,
     "next_cursor": null,
-    "published_at": "2026-12-29T09:53:15.335Z",
+    "published_at": "2026-12-29T17:44:31.868Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/BHD_IRR_FREE.json",
     "currency": "IRT"

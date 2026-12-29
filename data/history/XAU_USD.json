@@ -54792,10 +54792,10 @@
       "t_tehran": "2026-12-29T00:00:00+03:30",
       "open": 3605.23,
       "high": 3608.05,
-      "low": 3605.23,
-      "close": 3608.05,
+      "low": 3553.57,
+      "close": 3553.57,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/08"
@@ -54808,7 +54808,7 @@
     "unit": "toman",
     "count": 4212,
     "next_cursor": null,
-    "published_at": "2026-12-29T09:53:15.335Z",
+    "published_at": "2026-12-29T17:44:31.868Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/XAU_USD.json",
     "currency": "USD"

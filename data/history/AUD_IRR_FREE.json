@@ -43056,9 +43056,9 @@
       "open": 189090,
       "high": 190820,
       "low": 189090,
-      "close": 190820,
+      "close": 190250,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/08"
@@ -43071,7 +43071,7 @@
     "unit": "toman",
     "count": 3307,
     "next_cursor": null,
-    "published_at": "2026-12-29T09:53:15.335Z",
+    "published_at": "2026-12-29T17:44:31.868Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/AUD_IRR_FREE.json",
     "currency": "IRT"
