@@ -54839,6 +54839,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/07"
+    },
+    {
+      "t": "2026-12-28T20:30:00.000Z",
+      "t_tehran": "2026-12-29T00:00:00+03:30",
+      "open": 2.76,
+      "high": 2.76,
+      "low": 2.76,
+      "close": 2.76,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/08"
     }
   ],
   "meta": {
@@ -54846,9 +54859,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4218,
+    "count": 4219,
     "next_cursor": null,
-    "published_at": "2026-12-28T18:37:41.473Z",
+    "published_at": "2026-12-29T02:11:50.627Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/ENERGY_NATURAL_GAS.json",
     "currency": "USD"

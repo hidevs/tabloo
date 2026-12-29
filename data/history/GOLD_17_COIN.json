@@ -29697,6 +29697,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/07"
+    },
+    {
+      "t": "2026-12-28T20:30:00.000Z",
+      "t_tehran": "2026-12-29T00:00:00+03:30",
+      "open": 110000883,
+      "high": 110000883,
+      "low": 110000883,
+      "close": 110000883,
+      "volume": null,
+      "ticks": 1,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/08"
     }
   ],
   "meta": {
@@ -29704,9 +29717,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2280,
+    "count": 2281,
     "next_cursor": null,
-    "published_at": "2026-12-28T18:37:41.473Z",
+    "published_at": "2026-12-29T02:11:50.627Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_17_COIN.json",
     "currency": "IRT"
