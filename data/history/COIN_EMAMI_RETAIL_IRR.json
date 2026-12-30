@@ -32054,7 +32054,7 @@
       "low": 254480000,
       "close": 254480000,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
@@ -32067,7 +32067,7 @@
     "unit": "toman",
     "count": 2461,
     "next_cursor": null,
-    "published_at": "2026-12-29T23:09:55.932Z",
+    "published_at": "2026-12-30T03:40:00.891Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_EMAMI_RETAIL_IRR.json",
     "currency": "IRT"
