@@ -46898,11 +46898,11 @@
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
       "open": 25212400,
-      "high": 25212400,
+      "high": 25231100,
       "low": 25212400,
-      "close": 25212400,
+      "close": 25231100,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
@@ -46915,7 +46915,7 @@
     "unit": "toman",
     "count": 3603,
     "next_cursor": null,
-    "published_at": "2026-12-30T03:40:00.891Z",
+    "published_at": "2026-12-30T11:36:01.976Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_18K_IRR.json",
     "currency": "IRT"
