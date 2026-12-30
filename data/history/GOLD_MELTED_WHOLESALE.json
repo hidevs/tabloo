@@ -33437,11 +33437,11 @@
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
       "open": 109265000,
-      "high": 109346000,
+      "high": 109466000,
       "low": 109265000,
-      "close": 109346000,
+      "close": 109466000,
       "volume": null,
-      "ticks": 3,
+      "ticks": 4,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
@@ -33454,7 +33454,7 @@
     "unit": "toman",
     "count": 2568,
     "next_cursor": null,
-    "published_at": "2026-12-30T11:36:01.976Z",
+    "published_at": "2026-12-30T19:06:53.688Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_WHOLESALE.json",
     "currency": "IRT"
