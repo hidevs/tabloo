@@ -26871,10 +26871,10 @@
       "t_tehran": "2026-12-31T00:00:00+03:30",
       "open": 8761000,
       "high": 8761000,
-      "low": 8761000,
-      "close": 8761000,
+      "low": 7490000,
+      "close": 7490000,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
@@ -26887,7 +26887,7 @@
     "unit": "toman",
     "count": 2051,
     "next_cursor": null,
-    "published_at": "2026-12-31T00:35:29.783Z",
+    "published_at": "2026-12-31T07:43:33.944Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_BUBBLE_IRR.json",
     "currency": "IRT"
