@@ -58829,11 +58829,11 @@
       "t": "2026-12-30T20:30:00.000Z",
       "t_tehran": "2026-12-31T00:00:00+03:30",
       "open": 893.5,
-      "high": 922,
+      "high": 958.5,
       "low": 893.5,
-      "close": 922,
+      "close": 958.5,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
@@ -58846,7 +58846,7 @@
     "unit": "toman",
     "count": 4452,
     "next_cursor": null,
-    "published_at": "2026-12-31T07:43:33.944Z",
+    "published_at": "2026-12-31T16:01:00.372Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PALLADIUM.json",
     "currency": "USD"

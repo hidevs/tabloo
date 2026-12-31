@@ -44347,9 +44347,9 @@
       "open": 157710,
       "high": 159700,
       "low": 157710,
-      "close": 159700,
+      "close": 158870,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
@@ -44362,7 +44362,7 @@
     "unit": "toman",
     "count": 3406,
     "next_cursor": null,
-    "published_at": "2026-12-31T07:43:33.944Z",
+    "published_at": "2026-12-31T16:01:00.372Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/NZD_IRR_FREE.json",
     "currency": "IRT"

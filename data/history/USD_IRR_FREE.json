@@ -52767,9 +52767,9 @@
       "open": 293500,
       "high": 298090,
       "low": 293500,
-      "close": 298090,
+      "close": 294940,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
@@ -52782,7 +52782,7 @@
     "unit": "toman",
     "count": 4052,
     "next_cursor": null,
-    "published_at": "2026-12-31T07:43:33.944Z",
+    "published_at": "2026-12-31T16:01:00.372Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/USD_IRR_FREE.json",
     "currency": "IRT"

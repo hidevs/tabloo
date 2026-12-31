@@ -33452,9 +33452,9 @@
       "open": 109466000,
       "high": 110198000,
       "low": 109466000,
-      "close": 110198000,
+      "close": 109778000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
@@ -33467,7 +33467,7 @@
     "unit": "toman",
     "count": 2569,
     "next_cursor": null,
-    "published_at": "2026-12-31T07:43:33.944Z",
+    "published_at": "2026-12-31T16:01:00.372Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_MELTED_WHOLESALE.json",
     "currency": "IRT"
