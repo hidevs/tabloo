@@ -26887,7 +26887,7 @@
       "low": 7512000,
       "close": 7512000,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/11"
@@ -26900,7 +26900,7 @@
     "unit": "toman",
     "count": 2052,
     "next_cursor": null,
-    "published_at": "2027-01-01T02:29:14.122Z",
+    "published_at": "2027-01-01T10:07:10.278Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/COIN_HALF_BUBBLE_IRR.json",
     "currency": "IRT"
