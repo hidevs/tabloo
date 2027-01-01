@@ -43140,7 +43140,7 @@
       "low": 206250,
       "close": 206250,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/11"
@@ -43153,7 +43153,7 @@
     "unit": "toman",
     "count": 3313,
     "next_cursor": null,
-    "published_at": "2026-12-31T21:50:26.332Z",
+    "published_at": "2027-01-01T02:29:14.122Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/CAD_IRR_FREE.json",
     "currency": "IRT"

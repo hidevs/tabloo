@@ -58846,7 +58846,7 @@
       "low": 951.5,
       "close": 951.5,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/11"
@@ -58859,7 +58859,7 @@
     "unit": "toman",
     "count": 4453,
     "next_cursor": null,
-    "published_at": "2026-12-31T21:50:26.332Z",
+    "published_at": "2027-01-01T02:29:14.122Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/PALLADIUM.json",
     "currency": "USD"
