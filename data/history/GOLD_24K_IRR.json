@@ -45114,7 +45114,7 @@
       "low": 33774100,
       "close": 33774100,
       "volume": null,
-      "ticks": 1,
+      "ticks": 2,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/12"
@@ -45127,7 +45127,7 @@
     "unit": "toman",
     "count": 3465,
     "next_cursor": null,
-    "published_at": "2027-01-01T23:58:21.712Z",
+    "published_at": "2027-01-02T05:45:24.097Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/GOLD_24K_IRR.json",
     "currency": "IRT"
