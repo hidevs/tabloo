@@ -43433,10 +43433,10 @@
       "t_tehran": "2027-01-02T00:00:00+03:30",
       "open": 3603,
       "high": 3603,
-      "low": 3603,
-      "close": 3603,
+      "low": 3575,
+      "close": 3575,
       "volume": null,
-      "ticks": 2,
+      "ticks": 3,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/12"
@@ -43449,7 +43449,7 @@
     "unit": "toman",
     "count": 3337,
     "next_cursor": null,
-    "published_at": "2027-01-02T05:45:24.097Z",
+    "published_at": "2027-01-02T13:06:44.794Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/hidevs/tabloo/main/data/history/RUB_IRR_FREE.json",
     "currency": "IRT"
